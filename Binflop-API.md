@@ -2,8 +2,11 @@ Welcome to the Binflop API.
 
 ## [/documents] Documents
 ### POST [/] Upload file
+
 Uploads a file
+
 **Required parameters**
+
 data | the text to upload
 
 **Optional parameters**
