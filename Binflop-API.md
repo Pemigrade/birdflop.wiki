@@ -35,7 +35,7 @@ req = requests.post(url,data=data)
 
 ***
 
-You can access uploaded files by visiting the link provided by the key. The key should be concatenated to the end of https://bin.birdflop.com. For instance, an example script that provides a link after a POST request may look like:
+You can access uploaded files by converting the key to a link. The key should be concatenated to the end of https://bin.birdflop.com. For instance, a script that provides a link after a POST request may look like:
 ```
 import json
 
