@@ -7,7 +7,7 @@ Uploads a file
 
 **Required parameters**
 | Parameter | Description |
-|:---- |:--------- |
+|:---- |:---- |
 | data | the text to upload |
 
 **Optional parameters**
