@@ -11,8 +11,9 @@ Uploads a file
 | data | the text to upload |
 
 **Optional parameters**
-
-hide_ips | (bool) whether public IPs should be hidden. Defaults to false.
+| Parameter | Description |
+|:---- |:---- |
+| hide_ips | (bool) whether public IPs should be hidden. Defaults to false. |
 
 **Example request**
 ```
