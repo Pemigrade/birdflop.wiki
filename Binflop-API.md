@@ -10,7 +10,8 @@ data | the text to upload
 hide_ips | (bool) whether public IPs should be hidden. Defaults to false.
 
 **Example request**
-```import requests
+```
+import requests
 
 url = 'https://bin.birdflop.com/documents'
 
@@ -19,16 +20,20 @@ data = {
     'hide_ips': 'true'
 }
 
-req = requests.post(url,data=data)```
+req = requests.post(url,data=data)
+```
 
 **Example response**
-```{"key":"nawitaraqa"}```
+```
+{"key":"nawitaraqa"}
+```
 
 
 ***
 
 You can access uploaded files by visiting the link provided by the key. The key should be concatenated to the end of https://bin.birdflop.com. For instance, an example script that provides a link after a POST request may look like:
-```import json
+```
+import json
 
 key = json.loads(req.text)['key']
 print(f"https://bin.birdflop.com/{key}")
