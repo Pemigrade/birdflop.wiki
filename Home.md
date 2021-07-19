@@ -1,0 +1,1 @@
+Welcome to the Birdflop wiki: a collection of info pages for some Birdflop projects. Open-source projects contain information in their respective repositories.
