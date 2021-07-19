@@ -1,5 +1,3 @@
-# Welcome to the Binflop API.
-
 ## [/documents] Documents
 ### POST [/] Upload file
 
