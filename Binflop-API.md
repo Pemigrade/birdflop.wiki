@@ -1,4 +1,4 @@
-Welcome to the Binflop API.
+# Welcome to the Binflop API.
 
 ## [/documents] Documents
 ### POST [/] Upload file
