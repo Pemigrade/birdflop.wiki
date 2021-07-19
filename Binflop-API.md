@@ -19,12 +19,12 @@ import requests
 
 url = 'https://bin.birdflop.com/documents'
 
-data = {
+payload = {
     'data': 'This text, including this IP (12.34.56.78), will be uploaded',
     'hide_ips': 'true'
 }
 
-req = requests.post(url,data=data)
+req = requests.post(url,data=payload)
 ```
 
 **Example response**
